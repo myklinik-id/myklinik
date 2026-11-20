@@ -3,45 +3,257 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MyKlinik - Verifikasi Surat</title>
+<title>Personal Information - Calvyen</title>
 
 <style>
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f6f9;
+* {
   margin: 0;
-  padding: 20px;
+  padding: 0;
+  box-sizing: border-box;
 }
-.card {
-  max-width: 420px;
-  margin: 50px auto;
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px #0001;
+
+body {
+  background: #f1f5fa;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #142b49;
+  padding: 16px 12px 28px;
 }
-h2 {
-  color: #1877cc;
+
+.container {
+  max-width: 500px;
+  margin: auto;
 }
-.status {
-  background: #e7f8ed;
-  color: #188443;
-  padding: 12px;
-  border-radius: 8px;
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #173b68, #28558b);
+  color: white;
+  border-radius: 22px;
+  padding: 28px 22px;
+  position: relative;
+  overflow: hidden;
+}
+
+.header small {
+  letter-spacing: 2px;
+  font-size: 11px;
+  opacity: .8;
+}
+
+.header h1 {
+  font-size: 34px;
+  margin: 12px 0 6px;
+}
+
+.header p {
+  font-size: 14px;
+  opacity: .9;
+}
+
+.header::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 110px;
   font-weight: bold;
+  opacity: .08;
 }
-p {
-  color: #555;
+
+/* NOTICE */
+.notice {
+  margin: 18px 0;
+  background: #dceafd;
+  color: #234c7d;
+  border-radius: 15px;
+  padding: 17px;
+  font-size: 14px;
 }
+
+/* MAIN CARD */
+.card {
+  background: white;
+  border: 1px solid #dce5f0;
+  border-radius: 20px;
+  padding: 22px 18px;
+  box-shadow: 0 3px 12px rgba(30,60,100,.04);
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #28558b;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #d9e5f3;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e4eaf2;
+}
+
+.label {
+  color: #71839a;
+  font-size: 13px;
+  flex: 1;
+}
+
+.value {
+  font-size: 13px;
+  font-weight: bold;
+  text-align: right;
+  flex: 1;
+  line-height: 1.5;
+}
+
+/* COMPLAINT */
+.complaint {
+  background: #e4efff;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 22px 0;
+}
+
+.complaint h3 {
+  color: #204e83;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.complaint p {
+  color: #173653;
+  font-size: 15px;
+}
+
+/* PERIOD */
+.period {
+  border: 1.5px solid #83a8d8;
+  border-radius: 16px;
+  padding: 18px;
+  margin-top: 18px;
+}
+
+.period small {
+  color: #35659a;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 11px;
+}
+
+.period h2 {
+  font-size: 19px;
+  margin-top: 10px;
+  color: #183a63;
+  line-height: 1.4;
+}
+
+.period p {
+  margin-top: 7px;
+  color: #51677f;
+  font-size: 13px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  margin-top: 24px;
+  color: #7a8ca4;
+  font-size: 12px;
+  padding: 10px;
+}
+
 </style>
 </head>
 
 <body>
-<div class="card">
-  <h2>MyKlinik</h2>
-  <div class="status">✓ Dokumen Terverifikasi</div>
-  <p>Dokumen ini terdaftar dalam sistem verifikasi MyKlinik.</p>
-  <p>Keaslian dokumen dapat diperiksa melalui halaman ini.</p>
+
+<div class="container">
+
+  <div class="header">
+    <small>PERSONAL INFORMATION</small>
+    <h1>Calvyen</h1>
+    <p>Data pribadi &amp; informasi istirahat</p>
+  </div>
+
+  <div class="notice">
+    ℹ️ Informasi ini bersifat pribadi
+  </div>
+
+  <div class="card">
+
+    <div class="section">
+      <div class="section-title">DATA DIRI</div>
+
+      <div class="row">
+        <div class="label">Nama</div>
+        <div class="value">Calvyen</div>
+      </div>
+
+      <div class="row">
+        <div class="label">Tanggal lahir</div>
+        <div class="value">21 Juli 2007</div>
+      </div>
+
+      <div class="row">
+        <div class="label">Umur</div>
+        <div class="value">19 Tahun</div>
+      </div>
+
+      <div class="row">
+        <div class="label">Status pekerjaan</div>
+        <div class="value">Pegawai Swasta</div>
+      </div>
+
+      <div class="row">
+        <div class="label">Alamat</div>
+        <div class="value">
+          Rawa Pasung,<br>
+          RT 008 / RW 003
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">DATA FISIK</div>
+
+      <div class="row">
+        <div class="label">Tinggi badan</div>
+        <div class="value">160 cm</div>
+      </div>
+
+      <div class="row">
+        <div class="label">Berat badan</div>
+        <div class="value">43 kg</div>
+      </div>
+    </div>
+
+    <div class="complaint">
+      <h3>Keluhan</h3>
+      <p>Demam</p>
+    </div>
+
+    <div class="period">
+      <small>PERIODE ISTIRAHAT</small>
+      <h2>18 – 19 November 2026</h2>
+      <p>Durasi: 2 hari</p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    Informasi pribadi · Personal information
+  </div>
+
 </div>
+
 </body>
 </html>
